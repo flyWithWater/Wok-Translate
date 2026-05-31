@@ -1,0 +1,17 @@
+[
+  {"id":"g","zh":"克","en":"gram (g)","type":"WEIGHT","toBase":1.0},
+  {"id":"kg","zh":"千克","en":"kilogram (kg)","type":"WEIGHT","toBase":1000.0},
+  {"id":"liang","zh":"两","en":"liang","type":"WEIGHT","toBase":50.0},
+  {"id":"jin","zh":"斤","en":"jin","type":"WEIGHT","toBase":500.0},
+  {"id":"oz","zh":"盎司","en":"ounce (oz)","type":"WEIGHT","toBase":28.3495},
+  {"id":"lb","zh":"磅","en":"pound (lb)","type":"WEIGHT","toBase":453.592},
+
+  {"id":"ml","zh":"毫升","en":"millilitre (ml)","type":"VOLUME","toBase":1.0},
+  {"id":"l","zh":"升","en":"litre (L)","type":"VOLUME","toBase":1000.0},
+  {"id":"tsp","zh":"茶匙","en":"teaspoon (tsp)","type":"VOLUME","toBase":5.0,"system":"metric"},
+  {"id":"tbsp_metric","zh":"汤匙(15ml)","en":"tablespoon (NZ/UK, 15ml)","type":"VOLUME","toBase":15.0,"system":"metric"},
+  {"id":"tbsp_au","zh":"汤匙(澳20ml)","en":"tablespoon (AU, 20ml)","type":"VOLUME","toBase":20.0,"system":"au"},
+  {"id":"cup_metric","zh":"杯(250ml)","en":"cup (NZ/AU/UK, 250ml)","type":"VOLUME","toBase":250.0,"system":"metric"},
+  {"id":"cup_us","zh":"杯(美240ml)","en":"cup (US, 240ml)","type":"VOLUME","toBase":236.588,"system":"us"},
+  {"id":"cup_cn","zh":"量米杯(约180ml)","en":"rice cooker cup (~180ml)","type":"VOLUME","toBase":180.0,"system":"cn"}
+]

@@ -1,0 +1,17 @@
+[
+  {"id":"soy_light","zh":"生抽","pinyin":"sheng chou","en":"light soy sauce","category":"SEASONING","localNames":["soy sauce (thin)"],"whereToFind":"亚洲调料区或国际食品区,瓶身常标 light 或 生抽","substitute":"普通酱油 + 少许水","note":"调味为主,色浅、咸鲜","regions":["NZ","AU"]},
+  {"id":"soy_dark","zh":"老抽","pinyin":"lao chou","en":"dark soy sauce","category":"SEASONING","localNames":["soy sauce (dark)"],"whereToFind":"亚洲调料区","substitute":"生抽+少量糖色(上色效果弱)","note":"主要用于上色,味偏甜醇","regions":["NZ","AU"]},
+  {"id":"oyster_sauce","zh":"蚝油","pinyin":"hao you","en":"oyster sauce","category":"SEASONING","localNames":[],"whereToFind":"亚洲调料区","substitute":"素食用香菇蚝油","note":"提鲜增稠","regions":["NZ","AU"]},
+  {"id":"shaoxing_wine","zh":"料酒/绍兴酒","pinyin":"liao jiu","en":"Shaoxing cooking wine","category":"SEASONING","localNames":["Chinese cooking wine"],"whereToFind":"亚超酒/调料区","substitute":"dry sherry(干雪利酒)","note":"去腥增香","regions":["NZ","AU"]},
+  {"id":"chili_crisp","zh":"老干妈/辣椒酱","pinyin":"lao gan ma","en":"chili crisp / chili oil sauce","category":"SEASONING","localNames":["chilli crisp"],"whereToFind":"亚超;主流超市国际区偶有","substitute":null,"note":"香辣下饭","regions":["NZ","AU"]},
+  {"id":"potato_starch","zh":"太白粉/淀粉","pinyin":"tai bai fen","en":"potato starch","category":"GRAIN_FLOUR","localNames":["corn starch(可替)"],"whereToFind":"烘焙区","substitute":"玉米淀粉 corn starch","note":"勾芡/上浆;台式太白粉≈马铃薯淀粉","regions":["NZ","AU"]},
+  {"id":"plain_flour","zh":"中筋面粉","pinyin":"zhong jin mian fen","en":"plain / all-purpose flour","category":"GRAIN_FLOUR","localNames":["all-purpose flour"],"whereToFind":"烘焙区","substitute":null,"note":"包子馒头饺子家常用","regions":["NZ","AU"]},
+  {"id":"glutinous_rice_flour","zh":"糯米粉","pinyin":"nuo mi fen","en":"glutinous rice flour","category":"GRAIN_FLOUR","localNames":["sweet rice flour","mochiko"],"whereToFind":"亚超米面区","substitute":null,"note":"汤圆/年糕","regions":["NZ","AU"]},
+  {"id":"vermicelli","zh":"粉丝/冬粉","pinyin":"fen si","en":"mung bean vermicelli / glass noodles","category":"DRY_GOODS","localNames":["glass noodles","cellophane noodles"],"whereToFind":"亚超干货区","substitute":null,"note":"泡软即用","regions":["NZ","AU"]},
+  {"id":"dried_shiitake","zh":"香菇(干)","pinyin":"xiang gu","en":"dried shiitake mushrooms","category":"DRY_GOODS","localNames":[],"whereToFind":"亚超干货区","substitute":"鲜香菇 fresh shiitake","note":"泡发后香气更浓","regions":["NZ","AU"]},
+  {"id":"sichuan_pepper","zh":"花椒","pinyin":"hua jiao","en":"Sichuan pepper(corns)","category":"SPICE","localNames":["Szechuan pepper"],"whereToFind":"亚超香料区","substitute":null,"note":"麻味来源,勿与黑胡椒混","regions":["NZ","AU"]},
+  {"id":"star_anise","zh":"八角","pinyin":"ba jiao","en":"star anise","category":"SPICE","localNames":[],"whereToFind":"超市香料区/亚超","substitute":null,"note":"卤味/炖肉","regions":["NZ","AU"]},
+  {"id":"coriander","zh":"香菜","pinyin":"xiang cai","en":"coriander / cilantro","category":"VEGETABLE","localNames":["cilantro(美)"],"whereToFind":"蔬菜区;英联邦国家标 coriander","substitute":null,"note":"注意:英文 coriander 也指芫荽籽","regions":["NZ","AU"]},
+  {"id":"bok_choy","zh":"小白菜/青江菜","pinyin":"xiao bai cai","en":"bok choy / pak choi","category":"VEGETABLE","localNames":["pak choi"],"whereToFind":"蔬菜区或亚超","substitute":null,"note":"清炒/汤","regions":["NZ","AU"]},
+  {"id":"chinese_cabbage","zh":"大白菜","pinyin":"da bai cai","en":"napa / wombok cabbage","category":"VEGETABLE","localNames":["wombok","Chinese cabbage"],"whereToFind":"蔬菜区,常标 wombok(澳新)","substitute":null,"note":"火锅/饺子馅","regions":["NZ","AU"]}
+]

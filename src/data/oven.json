@@ -1,0 +1,13 @@
+[
+  {"gasMark":"1/4","celsius":110,"fahrenheit":225,"descZh":"极低温,慢烤/烘干","descEn":"Very cool"},
+  {"gasMark":"1/2","celsius":120,"fahrenheit":250,"descZh":"极低温","descEn":"Very cool"},
+  {"gasMark":"1","celsius":140,"fahrenheit":275,"descZh":"低温","descEn":"Cool"},
+  {"gasMark":"2","celsius":150,"fahrenheit":300,"descZh":"低温","descEn":"Cool"},
+  {"gasMark":"3","celsius":170,"fahrenheit":325,"descZh":"中低温","descEn":"Warm"},
+  {"gasMark":"4","celsius":180,"fahrenheit":350,"descZh":"中温,最常用烘焙","descEn":"Moderate"},
+  {"gasMark":"5","celsius":190,"fahrenheit":375,"descZh":"中高温","descEn":"Moderately hot"},
+  {"gasMark":"6","celsius":200,"fahrenheit":400,"descZh":"中高温","descEn":"Moderately hot"},
+  {"gasMark":"7","celsius":220,"fahrenheit":425,"descZh":"高温","descEn":"Hot"},
+  {"gasMark":"8","celsius":230,"fahrenheit":450,"descZh":"高温","descEn":"Hot"},
+  {"gasMark":"9","celsius":240,"fahrenheit":475,"descZh":"极高温","descEn":"Very hot"}
+]
