@@ -32,14 +32,15 @@ export default function UnitConvertPanel() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [category]);
 
-  const numeric = Number(valueText);
+  const normalizedValueText = valueText.replace(',', '.');
+  const numeric = Number(normalizedValueText);
 
   const result = useMemo(() => {
-    if (!valueText) return null;
+    if (!normalizedValueText) return null;
     if (!Number.isFinite(numeric)) return null;
     const r = convertUnit(numeric, fromUnit, toUnit);
     return r === null ? null : formatResult(r);
-  }, [valueText, numeric, fromUnit, toUnit]);
+  }, [normalizedValueText, numeric, fromUnit, toUnit]);
 
   return (
     <View style={styles.container}>
@@ -74,7 +75,7 @@ export default function UnitConvertPanel() {
 
       <View style={{ marginTop: 16 }}>
         <ResultCard
-          left={valueText ? `${valueText} ${fromUnit.zh}` : ''}
+          left={normalizedValueText ? `${normalizedValueText} ${fromUnit.zh}` : ''}
           right={result ? `${result} ${toUnit.id}` : ''}
         />
       </View>
