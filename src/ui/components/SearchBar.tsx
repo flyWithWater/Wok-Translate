@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, TextInput, Pressable, StyleSheet } from 'react-native';
+import { useTheme } from '../../theme/useTheme';
 
 type Props = {
   value: string;
@@ -8,14 +9,16 @@ type Props = {
 };
 
 export default function SearchBar({ value, onChange, placeholder }: Props) {
+  const { colors } = useTheme();
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, { backgroundColor: colors.surface, borderColor: colors.border }]}>
       <Text style={styles.icon}>🔍</Text>
       <TextInput
-        style={styles.input}
+        style={[styles.input, { color: colors.text }]}
         value={value}
         onChangeText={onChange}
         placeholder={placeholder}
+        placeholderTextColor={colors.textMuted}
         autoCorrect={false}
         autoCapitalize="none"
         returnKeyType="search"
@@ -24,10 +27,10 @@ export default function SearchBar({ value, onChange, placeholder }: Props) {
         <Pressable
           onPress={() => onChange('')}
           hitSlop={12}
-          android_ripple={{ color: '#00000014', borderless: true }}
+          android_ripple={{ color: colors.border, borderless: true }}
           style={({ pressed }) => [styles.clearButton, pressed && styles.clearButtonPressed]}
         >
-          <Text style={styles.clearText}>✕</Text>
+          <Text style={[styles.clearText, { color: colors.textMuted }]}>✕</Text>
         </Pressable>
       ) : null}
     </View>
@@ -41,10 +44,8 @@ const styles = StyleSheet.create({
     gap: 8,
     paddingHorizontal: 14,
     paddingVertical: 12,
-    backgroundColor: '#fff',
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: '#e6e6e6',
   },
   icon: {
     fontSize: 16,
@@ -52,7 +53,6 @@ const styles = StyleSheet.create({
   input: {
     flex: 1,
     fontSize: 16,
-    color: '#111',
     paddingVertical: 0,
   },
   clearButton: {
@@ -61,13 +61,11 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#f2f2f2',
   },
   clearButtonPressed: {
     opacity: 0.65,
   },
   clearText: {
     fontSize: 16,
-    color: '#666',
   },
 });

@@ -2,7 +2,7 @@ import type { Ingredient, IngredientCategory, MeasureUnit, OvenTemp, UnitType } 
 import unitsData from './units.json';
 import ovenData from './oven.json';
 import ingredientsData from './ingredients.json';
-import { normalize } from '@/src/lib/search';
+import { normalize } from '../lib/search';
 
 const units = unitsData as MeasureUnit[];
 const ovenTemps = ovenData as OvenTemp[];

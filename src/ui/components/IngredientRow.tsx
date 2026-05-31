@@ -1,6 +1,7 @@
 import React from 'react';
 import { Pressable, View, Text, StyleSheet } from 'react-native';
 import type { Ingredient } from '../../data/types';
+import { useTheme } from '../../theme/useTheme';
 
 type Props = {
   ingredient: Ingredient;
@@ -8,17 +9,18 @@ type Props = {
 };
 
 export default function IngredientRow({ ingredient, onPress }: Props) {
+  const { colors } = useTheme();
   return (
     <Pressable
       onPress={() => onPress(ingredient.id)}
-      android_ripple={{ color: '#00000014' }}
+      android_ripple={{ color: colors.border }}
       style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
     >
       <View style={styles.left}>
-        <Text style={styles.zh}>{ingredient.zh}</Text>
-        <Text style={styles.pinyin}>{ingredient.pinyin}</Text>
+        <Text style={[styles.zh, { color: colors.text }]}>{ingredient.zh}</Text>
+        <Text style={[styles.pinyin, { color: colors.textMuted }]}>{ingredient.pinyin}</Text>
       </View>
-      <Text style={styles.en} numberOfLines={2}>
+      <Text style={[styles.en, { color: colors.text }]} numberOfLines={2}>
         {ingredient.en}
       </Text>
     </Pressable>
@@ -33,9 +35,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    backgroundColor: '#fff',
     borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: '#e5e5e5',
   },
   rowPressed: {
     opacity: 0.72,
@@ -47,18 +47,15 @@ const styles = StyleSheet.create({
   zh: {
     fontSize: 18,
     fontWeight: '600',
-    color: '#111',
   },
   pinyin: {
     marginTop: 2,
     fontSize: 12,
-    color: '#777',
   },
   en: {
     flexShrink: 0,
     maxWidth: '44%',
     fontSize: 15,
-    color: '#333',
     textAlign: 'right',
   },
 });

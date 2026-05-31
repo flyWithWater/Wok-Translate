@@ -1,0 +1,52 @@
+export default {
+  tabs: { convert: 'Convert', ingredients: 'Ingredients', settings: 'Settings' },
+  convert: {
+    segUnits: 'Units', segTemp: 'Temperature & Heat',
+    weight: 'Weight', volume: 'Volume',
+    from: 'From', to: 'To',
+    enterValue: 'Enter value',
+    stovetop: {
+      title: 'Stovetop heat',
+      subtitle: 'Temperatures are approximate; follow recipe and cookware.',
+      high: 'High — Stir-fry, boil, reduce quickly',
+      medium: 'Medium — Everyday frying, pan-cook, braise',
+      low: 'Low — Simmer, slow-cook, reduce, keep warm',
+      veryLow: 'Very low — Long simmer, keep warm',
+    },
+    ovenTable: { gasMark: 'Gas Mark', celsius: '°C', fahrenheit: '°F' },
+    resultPlaceholder: '—',
+  },
+  ingredients: {
+    searchPlaceholder: 'Search ingredient (Chinese / pinyin / English)',
+    noResult: 'No match',
+    notFound: 'Ingredient not found',
+    back: 'Back',
+    fields: {
+      whereToFind: 'Where to find',
+      substitute: 'Substitute',
+      note: 'Tip',
+      otherNames: 'Other names',
+    },
+  },
+  category: {
+    SEASONING: 'Seasoning', GRAIN_FLOUR: 'Grains & Flour', DRY_GOODS: 'Dry goods',
+    VEGETABLE: 'Vegetable', SPICE: 'Spice', OTHER: 'Other',
+  },
+  settings: {
+    language: 'Language',
+    languageSystem: 'Follow system', languageZh: '中文', languageEn: 'English',
+    measurementSystem: 'Measurement system (affects cups/spoons)',
+    measurementNZDesc: '250 ml cup, 15 ml spoon',
+    measurementAUDesc: '250 ml cup, large AU spoon',
+    measurementUSDesc: 'US cup (240 ml)',
+    theme: 'Theme', themeSystem: 'Follow system', themeLight: 'Light', themeDark: 'Dark',
+    about: 'About', version: 'Version',
+    privacyStatement: 'This app does not collect any personal data.',
+    privacyPolicy: 'Privacy policy',
+  },
+  unitPicker: {
+    title: 'Choose unit',
+    close: 'Close',
+  },
+  common: { ok: 'OK', cancel: 'Cancel' },
+} as const;

@@ -4,14 +4,18 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import SegmentedControl from '../../src/ui/components/SegmentedControl';
 import UnitConvertPanel from '../../src/ui/convert/UnitConvertPanel';
 import TempConvertPanel from '../../src/ui/convert/TempConvertPanel';
+import { useT } from '../../src/i18n';
+import { useTheme } from '../../src/theme/useTheme';
 
 export default function ConvertScreen() {
   const [idx, setIdx] = useState(0);
+  const t = useT();
+  const { colors } = useTheme();
 
   return (
-    <SafeAreaView style={styles.safe}>
+    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }] }>
       <View style={styles.header}>
-        <SegmentedControl values={['单位', '温度 & 火候']} selectedIndex={idx} onChange={setIdx} />
+        <SegmentedControl values={[t('convert.segUnits'), t('convert.segTemp')]} selectedIndex={idx} onChange={setIdx} />
       </View>
 
       <View style={styles.body}>

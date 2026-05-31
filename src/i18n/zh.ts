@@ -1,0 +1,55 @@
+export default {
+  tabs: { convert: '换算', ingredients: '食材', settings: '设置' },
+  convert: {
+    segUnits: '单位', segTemp: '温度 & 火候',
+    weight: '重量', volume: '体积',
+    from: '从', to: '到',
+    enterValue: '输入数值',
+    stovetop: {
+      title: '炉灶火候',
+      subtitle: '温度仅供参考,以菜谱与实际锅具为准。',
+      high: '大火 — 爆炒、煮沸、快速收汁',
+      medium: '中火 — 日常炒制、煎、烧',
+      low: '小火 — 慢炖、煨、收汁、保温',
+      veryLow: '微火 — 长时间炖煮、保温',
+    },
+    ovenTable: { gasMark: 'Gas Mark', celsius: '°C', fahrenheit: '°F' },
+    resultPlaceholder: '—',
+  },
+  ingredients: {
+    searchPlaceholder: '搜索食材(中文 / 拼音 / 英文)',
+    noResult: '没有找到匹配的食材',
+    notFound: '未找到该食材',
+    back: '返回',
+    fields: {
+      whereToFind: '在哪买',
+      substitute: '替代方案',
+      note: '提示',
+      otherNames: '其他叫法',
+    },
+  },
+  ingredient: {
+    title: '食材详情',
+  },
+  category: {
+    SEASONING: '调味料', GRAIN_FLOUR: '米面', DRY_GOODS: '干货',
+    VEGETABLE: '蔬菜', SPICE: '香料', OTHER: '其他',
+  },
+  settings: {
+    language: '语言',
+    languageSystem: '跟随系统', languageZh: '中文', languageEn: 'English',
+    measurementSystem: '计量系统(影响杯/勺)',
+    measurementNZDesc: '250ml 杯, 15ml 勺',
+    measurementAUDesc: '250ml 杯, 澳式大勺',
+    measurementUSDesc: 'US 杯 (240ml)',
+    theme: '主题', themeSystem: '跟随系统', themeLight: '浅色', themeDark: '深色',
+    about: '关于', version: '版本',
+    privacyStatement: '本应用不收集任何个人数据。',
+    privacyPolicy: '隐私政策',
+  },
+  unitPicker: {
+    title: '选择单位',
+    close: '关闭',
+  },
+  common: { ok: '确定', cancel: '取消' },
+} as const;

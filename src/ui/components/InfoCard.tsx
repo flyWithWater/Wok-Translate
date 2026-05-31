@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
+import { useTheme } from '../../theme/useTheme';
 
 type Props = {
   title: string;
@@ -9,9 +10,10 @@ type Props = {
 };
 
 export default function InfoCard({ title, titleEn, icon, children }: Props) {
+  const { colors } = useTheme();
   return (
-    <View style={styles.card}>
-      <Text style={styles.title}>
+    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}> 
+      <Text style={[styles.title, { color: colors.text }]}>
         <Text style={styles.icon}>{icon} </Text>
         {title} / {titleEn}
       </Text>
@@ -22,14 +24,12 @@ export default function InfoCard({ title, titleEn, icon, children }: Props) {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: '#f7f7f7',
     borderRadius: 12,
     padding: 16,
   },
   title: {
     fontSize: 15,
     fontWeight: '700',
-    color: '#111',
     marginBottom: 10,
   },
   icon: {

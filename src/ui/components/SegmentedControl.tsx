@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
+import { useTheme } from '../../theme/useTheme';
 
 type Props = {
   values: [string, string];
@@ -8,16 +9,28 @@ type Props = {
 };
 
 export default function SegmentedControl({ values, selectedIndex, onChange }: Props) {
+  const { colors } = useTheme();
   return (
-    <View style={styles.row}>
+    <View style={[styles.row, { backgroundColor: colors.surface }] }>
       {values.map((v, i) => (
         <Pressable
           key={v}
           onPress={() => onChange(i)}
-          style={[styles.button, selectedIndex === i && styles.buttonActive]}
+          style={[
+            styles.button,
+            selectedIndex === i && { backgroundColor: colors.primary },
+          ]}
           accessibilityRole="button"
         >
-          <Text style={[styles.text, selectedIndex === i && styles.textActive]}>{v}</Text>
+          <Text
+            style={[
+              styles.text,
+              { color: colors.text },
+              selectedIndex === i && { color: colors.primaryOn, fontWeight: '600' },
+            ]}
+          >
+            {v}
+          </Text>
         </Pressable>
       ))}
     </View>
@@ -29,22 +42,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     borderRadius: 8,
     overflow: 'hidden',
-    backgroundColor: '#f0f0f0',
   },
   button: {
     flex: 1,
     paddingVertical: 8,
     alignItems: 'center',
   },
-  buttonActive: {
-    backgroundColor: '#e07a3c',
-  },
   text: {
-    color: '#333',
     fontSize: 16,
-  },
-  textActive: {
-    color: '#fff',
-    fontWeight: '600',
   },
 });

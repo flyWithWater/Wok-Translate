@@ -9,6 +9,8 @@ import SearchBar from '../../src/ui/components/SearchBar';
 import IngredientRow from '../../src/ui/components/IngredientRow';
 import CategorySection from '../../src/ui/ingredients/CategorySection';
 import { CATEGORY_LABELS } from '../../src/ui/ingredients/categoryLabels';
+import { useT } from '../../src/i18n';
+import { useTheme } from '../../src/theme/useTheme';
 
 type IngredientSection = {
   key: string;
@@ -39,9 +41,11 @@ export default function IngredientsTab() {
   }, [query]);
 
   const isSearching = query.trim().length > 0;
+  const t = useT();
+  const { colors } = useTheme();
 
   return (
-    <SafeAreaView style={styles.safe}>
+    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }] }>
       <SectionList
         sections={sections}
         keyExtractor={(item) => item.id}
@@ -58,12 +62,12 @@ export default function IngredientsTab() {
 
           return <CategorySection zh={section.title.zh} en={section.title.en} />;
         }}
-        ListHeaderComponent={<SearchBar value={query} onChange={setQuery} placeholder="搜索食材 / Search ingredient (中文 / pinyin / English)" />}
+        ListHeaderComponent={<SearchBar value={query} onChange={setQuery} placeholder={t('ingredients.searchPlaceholder')} />}
         ListHeaderComponentStyle={styles.searchHeader}
         ListEmptyComponent={
           isSearching ? (
             <View style={styles.emptyState}>
-              <Text style={styles.emptyText}>没有找到匹配的食材 / No match</Text>
+              <Text style={[styles.emptyText, { color: colors.textMuted }]}>{t('ingredients.noResult')}</Text>
             </View>
           ) : null
         }

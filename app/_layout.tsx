@@ -5,8 +5,10 @@ import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import 'react-native-reanimated';
-
-import { useColorScheme } from '@/components/useColorScheme';
+import { SettingsProvider } from '../src/store/settings';
+import { StatusBar } from 'expo-status-bar';
+import { useTheme } from '@/src/theme/useTheme';
+import { useT } from '../src/i18n';
 
 export {
   // Catch any errors thrown by the Layout component.
@@ -45,13 +47,24 @@ export default function RootLayout() {
 }
 
 function RootLayoutNav() {
-  const colorScheme = useColorScheme();
+  // Wrap app with SettingsProvider so hooks can read settings during render
+  return (
+    <SettingsProvider>
+      <ThemeBridge />
+    </SettingsProvider>
+  );
+}
+
+function ThemeBridge() {
+  const { isDark } = useTheme();
+  const t = useT();
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
+    <ThemeProvider value={isDark ? DarkTheme : DefaultTheme}>
+      <StatusBar style={isDark ? 'light' : 'dark'} />
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="ingredient/[id]" options={{ title: 'Ingredient' }} />
+        <Stack.Screen name="ingredient/[id]" options={{ title: t('ingredient.title') }} />
       </Stack>
     </ThemeProvider>
   );
