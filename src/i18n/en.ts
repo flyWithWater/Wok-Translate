@@ -47,6 +47,11 @@ export default {
     privacyStatement: 'This app does not collect any personal data.',
     privacyPolicy: 'Privacy policy',
   },
+  errors: {
+    fallbackTitle: '出错了 / Something went wrong',
+    fallbackBody: 'Something went wrong while rendering this screen. Try again or go back.',
+    retry: 'Retry',
+  },
   unitPicker: {
     title: 'Choose unit',
     close: 'Close',

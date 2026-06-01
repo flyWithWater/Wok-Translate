@@ -1,0 +1,32 @@
+import React, { useState } from "react";
+import { StyleSheet, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import SegmentedControl from "../../src/ui/components/SegmentedControl";
+import TempConvertPanel from "../../src/ui/convert/TempConvertPanel";
+import UnitConvertPanel from "../../src/ui/convert/UnitConvertPanel";
+
+export default function ConvertScreen() {
+  const [idx, setIdx] = useState(0);
+
+  return (
+    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]}>
+      <View style={styles.header}>
+        <SegmentedControl
+          values={[t("convert.segUnits"), t("convert.segTemp")]}
+          selectedIndex={idx}
+          onChange={setIdx}
+        />
+      </View>
+
+      <View style={styles.body}>
+        {idx === 0 ? <UnitConvertPanel /> : <TempConvertPanel />}
+      </View>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  safe: { flex: 1, backgroundColor: "#fafafa" },
+  header: { padding: 5 },
+  body: { flex: 1 },
+});

@@ -47,6 +47,11 @@ export default {
     privacyStatement: '本应用不收集任何个人数据。',
     privacyPolicy: '隐私政策',
   },
+  errors: {
+    fallbackTitle: '出错了 / Something went wrong',
+    fallbackBody: '页面渲染时遇到问题,可以重试或返回上一级。',
+    retry: '重试',
+  },
   unitPicker: {
     title: '选择单位',
     close: '关闭',

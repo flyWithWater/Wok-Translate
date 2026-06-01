@@ -20,7 +20,7 @@ export default function IngredientDetailScreen() {
     return (
       <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]}>
         <View style={styles.notFound}>
-          <Text style={[styles.notFoundTitle, { color: colors.text }]}>{t('ingredients.notFound')}</Text>
+          <Text style={[styles.notFoundTitle, { color: colors.text }]}>未找到 / Not found</Text>
           <Pressable
             onPress={() => router.replace('/(tabs)/ingredients')}
             android_ripple={{ color: colors.border }}
@@ -56,9 +56,11 @@ export default function IngredientDetailScreen() {
         </View>
 
         <View style={styles.cards}>
-          <InfoCard title={t('ingredients.fields.whereToFind')} titleEn="Where to find" icon="🛒">
-            <Text style={[styles.cardText, { color: colors.text }]}>{ingredient.whereToFind}</Text>
-          </InfoCard>
+          {Boolean(ingredient.whereToFind && ingredient.whereToFind.trim()) ? (
+            <InfoCard title={t('ingredients.fields.whereToFind')} titleEn="Where to find" icon="🛒">
+              <Text style={[styles.cardText, { color: colors.text }]}>{ingredient.whereToFind}</Text>
+            </InfoCard>
+          ) : null}
 
           {hasSubstitute ? (
             <InfoCard title={t('ingredients.fields.substitute')} titleEn="Substitute" icon="↔️">

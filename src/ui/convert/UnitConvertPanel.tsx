@@ -48,7 +48,7 @@ export default function UnitConvertPanel() {
   const numeric = Number(normalizedValueText);
 
   const result = useMemo(() => {
-    if (!normalizedValueText) return null;
+    if (normalizedValueText === '') return null;
     if (!Number.isFinite(numeric)) return null;
     const r = convertUnit(numeric, fromUnit, toUnit);
     return r === null ? null : formatResult(r);
@@ -91,7 +91,7 @@ export default function UnitConvertPanel() {
 
       <View style={{ marginTop: 16 }}>
         <ResultCard
-          left={normalizedValueText ? `${normalizedValueText} ${fromUnit.zh}` : ''}
+          left={normalizedValueText === '' ? '' : `${normalizedValueText} ${fromUnit.zh}`}
           right={result ? `${result} ${toUnit.id}` : ''}
           placeholder={t('convert.resultPlaceholder')}
         />

@@ -9,11 +9,7 @@ import { SettingsProvider } from '../src/store/settings';
 import { StatusBar } from 'expo-status-bar';
 import { useTheme } from '@/src/theme/useTheme';
 import { useT } from '../src/i18n';
-
-export {
-  // Catch any errors thrown by the Layout component.
-  ErrorBoundary,
-} from 'expo-router';
+import ErrorBoundary from '../src/ui/components/ErrorBoundary';
 
 export const unstable_settings = {
   initialRouteName: '(tabs)',
@@ -50,7 +46,9 @@ function RootLayoutNav() {
   // Wrap app with SettingsProvider so hooks can read settings during render
   return (
     <SettingsProvider>
-      <ThemeBridge />
+      <ErrorBoundary>
+        <ThemeBridge />
+      </ErrorBoundary>
     </SettingsProvider>
   );
 }
