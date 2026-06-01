@@ -13,7 +13,7 @@ export default function ConvertScreen() {
   const { colors } = useTheme();
 
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]}>
+      <SafeAreaView edges={['left', 'right', 'bottom']} style={[styles.safe, { backgroundColor: colors.bg }]}>
       <View style={styles.header}>
         <SegmentedControl
           values={[t('convert.segUnits'), t('convert.segTemp')]}

@@ -45,7 +45,7 @@ export default function IngredientsTab() {
   const { colors } = useTheme();
 
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }] }>
+      <SafeAreaView edges={['left', 'right', 'bottom']} style={[styles.safe, { backgroundColor: colors.bg }] }>
       <SectionList
         sections={sections}
         keyExtractor={(item) => item.id}

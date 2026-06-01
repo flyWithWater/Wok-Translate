@@ -38,7 +38,7 @@ export default function IngredientDetailScreen() {
   const hasLocalNames = Boolean(ingredient.localNames && ingredient.localNames.length > 0);
 
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }] }>
+      <SafeAreaView edges={['left', 'right', 'bottom']} style={[styles.safe, { backgroundColor: colors.bg }] }>
       <ScrollView contentContainerStyle={styles.content}>
         <View style={styles.headerBlock}>
           <Text style={[styles.summary, { color: colors.textMuted }]}>{ingredient.zh} / {ingredient.pinyin} / {ingredient.en}</Text>

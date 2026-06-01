@@ -2,12 +2,12 @@ import * as Linking from "expo-linking";
 import React from "react";
 import {
     Pressable,
-    SafeAreaView,
     ScrollView,
     StyleSheet,
     Text,
     View,
 } from "react-native";
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useT } from "../../src/i18n";
 import { useSettings } from "../../src/store/settings";
 import { useTheme } from "../../src/theme/useTheme";
@@ -32,7 +32,7 @@ export default function SettingsTab() {
   };
 
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: colors.bg }]}>
+      <SafeAreaView edges={['left', 'right', 'bottom']} style={[styles.safe, { backgroundColor: colors.bg }]}>
       <ScrollView contentContainerStyle={styles.content}>
         <Text style={[styles.sectionTitle, { color: colors.text }]}>
           {t("settings.language")}
